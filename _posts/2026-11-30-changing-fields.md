@@ -1,6 +1,6 @@
 ---
 layout: post
-title: vp!=vnp, lower and upper bounds for matmul
+title: lower and upper bounds for matmul
 subtitle: ramblings on complexity theory (pt 2)
 tags: [complexity theory]
 fav: y
