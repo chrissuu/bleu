@@ -45,7 +45,7 @@ Interestingly, Cloudflare uses a wall of about 100 lava lamps in its San Francis
   <em>Cloudflare's lava lamp wall. Photo by Fastily, <a href="https://commons.wikimedia.org/wiki/File:Lava_Lamps_at_Cloudflare_1_2022-12-04.jpeg">CC BY-SA 4.0</a>.</em>
 </p>
 
-We will lastly define pseudorandomness as $$\mathcal{P} = \mathcal{O} \setminus \mathcal{E}$$. 
+We will lastly define pseudorandomness as $$\mathcal{P} = \mathcal{E} \setminus \mathcal{O}$$. 
 
 Hence, it seems reasonable to believe the inclusion is strict: $$\mathcal{O} \subsetneq \mathcal{E}$$ and therefore, pseudorandomness exists. 
 
