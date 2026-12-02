@@ -7,14 +7,16 @@ fav: y
 ---
 *What* is randomness?
 
-For the theoretical computer scientist in the late 1970s, before the hardness v. randomness program truly took off, I think this was a metaphysical question more than it was a mathematical one. Before the 1970s, randomness in mathematics would be studied via properties of randomness, but not necessarily the "source" of randomness.
+For the theoretical computer scientist in the late 1970s, before the hardness v. randomness program truly took off, this was a metaphysical question more than it was a mathematical one. Before the 1970s, randomness in mathematics would be studied via properties of randomness, but not necessarily the "source" of randomness.
 
 One would take for granted that uniform randomness (a fair coin) exists, and from this source of randomness, ask various questions and develop a theory to understand patterns in randomness (probability theory)[^1].
 
 In other words, the question of, "*where* can we get a fair coin" wasn't really the subject of
 mathematical inquiry, but rather a philosophical/metaphysical one.
 
-Randomness has been a question spanning many centuries of recorded history, from "Tyche" and "Automaton" in Aristotle's *Physics* (~330 BCE), Spinoza, Hume, and Laplace, who holds the classical perspective, Einstein + Bohr ("God doesn't play dice with the universe"), Kolmogorov/Chaitin/Martin-Löf (who studied the compression perspective), and finally the more recent complexity theory viewpoint of Yao, Blum, Nisan, and Wigderson (to name a few). As our theories of mathematics became richer, viewpoints shifted from something more abstract (metaphysics) to something more concrete with formal definitions and anchors in reality (quantum mechanics, computability theory, complexity theory). 
+Randomness has been a question spanning many centuries of recorded history, from "Tyche" and "Automaton" in Aristotle's *Physics* (~330 BCE), Spinoza, Hume, and Laplace, who holds the classical perspective, Einstein + Bohr ("God doesn't play dice with the universe"), Kolmogorov/Chaitin/Martin-Löf (who studied the compression perspective), and finally the more recent complexity theory viewpoint of Yao, Blum, Nisan, and Wigderson (to name a few). 
+
+As our theories of mathematics became richer, viewpoints shifted from something more abstract (metaphysics) to something more concrete with formal definitions and anchors in reality (quantum mechanics, computability theory, complexity theory). 
 
 # Epistemic vs. Ontic Randomness
 

@@ -5,7 +5,7 @@ subtitle: ramblings on complexity theory (pt 2)
 tags: [complexity theory]
 fav: y
 ---
-Recently, in very surprising news, an internal model from Anthropic seems to have resolved the VP vs VNP, the algebraic version of the P vs. NP question, and a major open question[^1].
+Recently, in very surprising news, an internal model from Anthropic seems to have resolved VP vs VNP, the algebraic version of the P vs. NP question, and a major open question[^1].
 
 The proof circumvented the original program (geometric complexity theory) for resolving this question, and it was believed that it would be ages before this problem would be resolved. 
 
