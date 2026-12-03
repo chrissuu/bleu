@@ -1,7 +1,7 @@
 
 <div class="filter-bar">
     <span class="tab-button-container">
-        <button class="tab-button" data-filter="26" onclick="filterPosts('26')">[26]</button>
+        <button class="tab-button" data-filter="26" onclick="filterPosts('26')">26</button>
     </span>
     <span class="vertical-bar">|</span>
     <span class="tab-button-container">
@@ -21,10 +21,10 @@
     </span>
     <span class="vertical-bar">|</span>
     <span class="tab-button-container">
-        <button class="tab-button" data-filter="fav" onclick="filterPosts('fav')">fav</button>
+        <button class="tab-button" data-filter="fav" onclick="filterPosts('fav')">[fav]</button>
     </span>
     <span class="description-separator"> &gt;&gt;</span>
-    <div class="description" id ="description">all posts</div>
+    <div class="description" id ="description">favorite posts</div>
 </div>
 
 
@@ -187,9 +187,9 @@
     const FILTERS = ['26', '25', '24', '23', 'all', 'fav'];
 
     function applyDefaultFilter() {
-        // Allow linking straight to a filter, e.g. /bleu/#fav or /bleu/#25
+        // Allow linking straight to a filter, e.g. /bleu/#25 or /bleu/#all
         var fromHash = window.location.hash.replace('#', '');
-        filterPosts(FILTERS.includes(fromHash) ? fromHash : '{{ include.default | default: "26" }}');
+        filterPosts(FILTERS.includes(fromHash) ? fromHash : 'fav');
     }
 
     document.querySelectorAll('.tab-button').forEach(button => {
