@@ -16,7 +16,7 @@ x \notin L &\implies \exists z \; \forall y \; V(x, y, z) = 0.
 \end{aligned}
 $$
 
-This is a very strange theorem at first since the naive upper bound we can place on $$\textsf{S}_2^\textsf{P}$$ is $$\textsf{S}_2^\textsf{P} \subseteq \Sigma_2^\textsf{P} \cap \Pi_2^\textsf{P}$$. This makes it feel like it should have a 2-quantifier lower bound but indeed, we can actually simulate it with just one quantifier if you allow some randomness.
+This is a very strange theorem at first since the naive upper bound we can place on $$\textsf{S}_2^\textsf{P}$$ is $$\textsf{S}_2^\textsf{P} \subseteq \Sigma_2^\textsf{P} \cap \Pi_2^\textsf{P}$$. However, Cai's theorem says, perhaps surprisingly, we can actually simulate it with just one quantifier if you allow some randomness.
 
 Furthermore, under some hardness assumptions, it is possible to get that $$\textsf{S}_2^\textsf{P} = \textsf{P}^\textsf{NP} = \textsf{ZPP}^\textsf{NP}$$. 
 
